@@ -1,0 +1,29 @@
+# VS Code (settings.json contient la connexion SQLTools avec le mot de passe)
+.vscode/
+*.session.sql
+
+# Backend Dart Frog
+backend/.dart_tool/
+backend/build/
+backend/.env
+backend/uploads/
+
+# Flutter (frontend)
+frontend/.dart_tool/
+frontend/build/
+frontend/android/.gradle/
+frontend/android/.kotlin/
+frontend/android/local.properties
+
+# IDE / système
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.keystore
+*.jks
+key.properties
